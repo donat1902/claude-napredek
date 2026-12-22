@@ -1,0 +1,1 @@
+{ "name": "napredek", "version": "0.2.0", "description": "Stranska plosca: koliko agentov dela, napredek zadnje naloge in ocena preostalega casa", "types": "./types/index.d.ts" }
